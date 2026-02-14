@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/chatbot/:path*",
+      "destination": "https://your-backend-service-url/chatbot/:path*"
+    }
+  ]
+}
